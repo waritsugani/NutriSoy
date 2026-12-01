@@ -151,3 +151,156 @@ button, input, select, textarea { font-family: inherit; }
   transition: border-color 0.15s ease, color 0.15s ease;
 }
 .social-circle:hover { border-color: var(--olive-dark); color: var(--olive-dark); }
+
+.hero-banners-section { padding: 8px 0 56px; }
+.hero-banners-section .container-1440 { display: flex; flex-direction: column; gap: 20px; }
+.hero-banner {
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background-color: #2f3b22;
+  display: flex;
+  align-items: center;
+}
+.hero-banner-primary { min-height: 440px; }
+.hero-banner-secondary { min-height: 350px; }
+.hero-banner-bg, .about-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.hero-overlay-left {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(25, 34, 17, 0.84) 0%, rgba(25, 34, 17, 0.56) 48%, rgba(25, 34, 17, 0.18) 100%);
+}
+.hero-banner-content {
+  position: relative;
+  z-index: 2;
+  padding: 56px 64px;
+  max-width: 650px;
+  color: #ffffff;
+}
+
+.hero-title {
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  margin-bottom: 18px;
+}
+.hero-subtitle-heading {
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+.hero-desc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-on-dark-muted);
+  max-width: 500px;
+}
+.hero-desc-compact { margin-bottom: 24px; }
+.hero-meta-tags {
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.8);
+}
+.hero-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.section-heading {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 32px;
+}
+
+.benefits-section { padding: 12px 0 64px; }
+.variants-preview-section, .cta-banner-section { padding: 8px 0 64px; }
+.benefits-grid, .variants-grid, .flow-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.benefit-card {
+  background-color: var(--olive-dark);
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 28px 30px 32px;
+  min-height: 205px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.benefit-icon-box {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+.asset-icon { width: 20px; height: 20px; object-fit: contain; }
+.benefit-card-title { font-size: 18px; font-weight: 700; margin-bottom: 10px; letter-spacing: -0.01em; }
+.benefit-card-desc { font-size: 13.5px; line-height: 1.6; color: var(--text-on-dark-muted); }
+
+.variant-card, .flow-card, .table-card-wrapper, .faq-accordion, .trust-card-box {
+  background-color: var(--bg-card-white);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+.variant-card { overflow: hidden; display: flex; flex-direction: column; }
+.variant-card-media { position: relative; height: 230px; background-color: #ebe6dc; overflow: hidden; }
+.variant-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+  background-color: var(--olive-dark);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+}
+.variant-product-img, .product-detail-photo { width: 100%; height: 100%; object-fit: cover; }
+.variant-card-body {
+  padding: 24px 24px 28px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+.variant-card-title { font-size: 19px; font-weight: 800; margin-bottom: 8px; }
+.variant-card-desc { font-size: 13px; line-height: 1.55; color: var(--text-secondary); margin-bottom: 20px; }
+
+.cta-banner-box {
+  background-color: var(--olive-dark);
+  color: #ffffff;
+  border-radius: var(--radius-xl);
+  padding: 56px 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.cta-banner-title { font-size: 34px; font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 14px; }
+.cta-banner-desc { font-size: 14.5px; line-height: 1.6; color: var(--text-on-dark-muted); margin-bottom: 28px; }
+.cta-banner-actions { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
