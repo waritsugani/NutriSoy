@@ -304,3 +304,88 @@ button, input, select, textarea { font-family: inherit; }
 .cta-banner-title { font-size: 34px; font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 14px; }
 .cta-banner-desc { font-size: 14.5px; line-height: 1.6; color: var(--text-on-dark-muted); margin-bottom: 28px; }
 .cta-banner-actions { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
+
+.produk-hero-header { padding: 32px 0 36px; }
+.page-main-title { font-size: 38px; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 10px; }
+.page-main-subtitle { font-size: 14.5px; color: var(--text-secondary); margin-bottom: 24px; }
+.variant-filter-tabs { display: inline-flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.variant-tab {
+  display: inline-block;
+  background-color: #ffffff;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-pill);
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+.variant-tab:hover { border-color: var(--olive-dark); color: var(--text-primary); }
+.variant-tab.is-active { background-color: var(--olive-dark); border-color: var(--olive-dark); color: #ffffff; }
+
+.produk-list-section { padding-bottom: 72px; }
+.produk-stack { display: flex; flex-direction: column; gap: 28px; }
+.product-detail-card {
+  background-color: var(--bg-card-white);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 440px 1fr;
+  gap: 36px;
+  align-items: start;
+  scroll-margin-top: 24px;
+}
+.product-detail-card:target { border-color: var(--olive-dark); }
+.product-detail-left { display: flex; flex-direction: column; gap: 16px; }
+.product-detail-photo-wrap { width: 100%; height: 290px; border-radius: var(--radius-lg); overflow: hidden; background-color: #ebe6dc; }
+.serving-guide-box {
+  background-color: var(--bg-step-box);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+}
+.serving-guide-title { font-size: 14px; font-weight: 700; margin-bottom: 12px; }
+.serving-steps { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.serving-steps li { display: flex; align-items: center; gap: 10px; font-size: 12.5px; color: var(--text-secondary); }
+.step-num {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--bg-soft-olive);
+  color: var(--olive-dark);
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.product-detail-right { display: flex; flex-direction: column; }
+.product-detail-name { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px; }
+.product-detail-price { font-size: 20px; font-weight: 700; color: var(--olive-dark); margin-bottom: 4px; }
+.product-detail-meta { font-size: 12px; color: var(--text-muted); margin-bottom: 12px; }
+.product-detail-desc { font-size: 13.5px; line-height: 1.6; color: var(--text-secondary); margin-bottom: 20px; }
+
+.nutrition-box {
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 16px 20px 12px;
+  margin-bottom: 20px;
+}
+.nutrition-box-header { border-bottom: 2px solid var(--text-primary); padding-bottom: 8px; margin-bottom: 4px; }
+.nutrition-title { font-size: 13.5px; font-weight: 800; }
+.nutrition-serving { font-size: 11.5px; color: var(--text-muted); }
+.nutrition-table, .data-table { width: 100%; border-collapse: collapse; }
+.nutrition-table td {
+  padding: 8px 4px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border-card);
+}
+.nutrition-table tr:last-child td, .data-table tbody tr:last-child td, .faq-item:last-child { border-bottom: none; }
+.nutrition-table td:last-child { text-align: right; font-weight: 700; color: var(--text-primary); }
+.nutrition-table tr.row-highlight { background-color: var(--bg-soft-olive); }
+.nutrition-table tr.row-highlight td { font-weight: 700; color: var(--olive-dark); padding-block: 9px; }
+.nutrition-table tr.row-highlight td:last-child { font-size: 15px; }
