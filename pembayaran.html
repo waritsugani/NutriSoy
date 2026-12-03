@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembayaran QRIS — NutriSoy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-pembayaran">
+  <header class="site-header">
+    <div class="header-inner frame-1423">
+      <a href="index.html" class="brand-logo" aria-label="NutriSoy Beranda">
+        <span class="brand-icon-wrap"><img src="" alt="" class="asset-logo-icon" data-asset="logo-leaf"></span>
+        <span class="brand-text">NutriSoy</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="produk.html" class="nav-link">Produk &amp; Nutrisi</a>
+        <a href="tentang.html" class="nav-link">Tentang &amp; Edukasi</a>
+        <a href="pesan.html" class="nav-link is-active">Pesan Sekarang</a>
+      </nav>
+      <a href="pesan.html" class="btn-header-cta">Pesan Sekarang</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="payment-page-section">
+      <div class="container-1440">
+        <div class="order-title-row">
+          <div>
+            <h1 class="order-main-title">Pembayaran QRIS</h1>
+            <p class="payment-subtitle">Scan kode QR di bawah ini menggunakan aplikasi e-wallet atau mobile banking Anda.</p>
+          </div>
+          <ol class="order-steps-indicator">
+            <li class="step-item">1. Pilih Varian</li>
+            <li class="step-divider" aria-hidden="true">/</li>
+            <li class="step-item">2. Detail Pengiriman</li>
+            <li class="step-divider" aria-hidden="true">/</li>
+            <li class="step-item is-current">3. Pembayaran QR</li>
+          </ol>
+        </div>
+
+        <div class="payment-grid">
+          <div class="qr-card">
+            <div class="qr-card-top">
+              <span class="qr-badge">QRIS NUTRISOY INDONESIA</span>
+              <span class="qr-total-label">Total Pembayaran</span>
+            </div>
+            <p class="qr-total-amount" id="qrTotalAmount">Rp 135.000</p>
+
+            <div class="qr-box-frame">
+              <img src="" alt="Kode QR Pembayaran NutriSoy" class="qr-image" data-asset="qris-pembayaran">
+            </div>
+
+            <ol class="qr-steps">
+              <li>Buka aplikasi QRIS, e-wallet, atau m-banking.</li>
+              <li>Arahkan kamera ke kode QR dan pastikan nominal sesuai.</li>
+              <li>Simpan bukti bayar lalu konfirmasi pesanan.</li>
+            </ol>
+          </div>
+
+          <div class="order-summary-card">
+            <h2 class="summary-card-title">Ringkasan Pesanan</h2>
+            <div id="paymentOrderSummary" class="summary-rows"></div>
+
+            <div class="payment-actions">
+              <button type="button" id="confirmPaidBtn" class="btn btn-gold btn-full-width">Saya Sudah Bayar</button>
+              <a href="pesan.html" class="btn btn-white btn-full-width">Ubah Detail Pesanan</a>
+            </div>
+
+            <p id="paymentStatusText" class="payment-status-note"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="thankYouModal" tabindex="-1" aria-labelledby="thankYouModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content payment-modal-card">
+        <div class="modal-header payment-modal-header">
+          <h2 class="modal-title payment-modal-title" id="thankYouModalLabel">Terima Kasih!</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body payment-modal-body">
+          <p id="modalThankYouDesc">Terima kasih sudah memesan NutriSoy. Konfirmasi pembayaran Anda telah dicatat dan pesanan segera diproses.</p>
+          <p class="payment-modal-sub">Simpan bukti transaksi QRIS Anda bila diperlukan saat verifikasi.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner frame-1423">
+      <p class="footer-copyright">&copy; 2026 NutriSoy Indonesia. All Rights Reserved.</p>
+      <nav class="footer-nav" aria-label="Navigasi Footer">
+        <a href="index.html" class="footer-link">Beranda</a>
+        <a href="produk.html" class="footer-link">Produk &amp; Nutrisi</a>
+        <a href="tentang.html" class="footer-link">Tentang &amp; Edukasi</a>
+        <a href="pesan.html" class="footer-link">Pesan Sekarang</a>
+      </nav>
+      <div class="footer-socials">
+        <a href="#" class="social-circle" aria-label="Instagram NutriSoy" data-social="instagram">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="#" class="social-circle" aria-label="WhatsApp NutriSoy" data-social="whatsapp">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script>
+    const rawOrder = sessionStorage.getItem("nutrisoyOrder");
+    const summaryBox = document.getElementById("paymentOrderSummary");
+    const totalEl = document.getElementById("qrTotalAmount");
+    const statusEl = document.getElementById("paymentStatusText");
+    const modalDescEl = document.getElementById("modalThankYouDesc");
+    const thankYouModal = new bootstrap.Modal(document.getElementById("thankYouModal"));
+
+    if (!rawOrder) {
+      summaryBox.innerHTML = `<p class="mb-0">Belum ada data pesanan aktif. Silakan isi formulir pemesanan terlebih dahulu.</p>`;
+      totalEl.textContent = "Rp 0";
+    } else {
+      const order = JSON.parse(rawOrder);
+      const formattedTotal = `Rp ${Number(order.total).toLocaleString("id-ID")}`;
+      totalEl.textContent = formattedTotal;
+
+      summaryBox.innerHTML = `
+        <div class="summary-row"><span>Nama</span><strong>${order.name}</strong></div>
+        <div class="summary-row"><span>WhatsApp / Telepon</span><strong>${order.phone}</strong></div>
+        <div class="summary-row"><span>Varian</span><strong>${order.variant} (${order.qty} pouch)</strong></div>
+        <div class="summary-row"><span>Metode</span><strong>${order.payment}</strong></div>
+        <div class="summary-row"><span>Alamat</span><strong>${order.address}</strong></div>
+        ${order.notes ? `<div class="summary-row"><span>Catatan</span><strong>${order.notes}</strong></div>` : ""}
+        <div class="summary-row summary-total"><span>Total Bayar</span><strong>${formattedTotal}</strong></div>
+      `;
+    }
+
+    document.getElementById("confirmPaidBtn").addEventListener("click", () => {
+      statusEl.textContent = "Konfirmasi pembayaran tercatat. Simpan bukti transfer QRIS Anda untuk proses verifikasi pesanan.";
+      if (rawOrder) {
+        const order = JSON.parse(rawOrder);
+        modalDescEl.textContent = `Terima kasih, ${order.name}! Konfirmasi pembayaran untuk ${order.variant} (${order.qty} pouch) telah dicatat.`;
+      }
+      thankYouModal.show();
+    });
+  </script>
+</body>
+</html>
